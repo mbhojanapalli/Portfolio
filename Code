@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mani Harsha - Product Manager Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .metric-highlight {
+            color: #2563eb; /* blue-600 */
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-900">Mani Harsha</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#about" class="text-slate-600 hover:text-blue-600 transition duration-300">About</a>
+                <a href="#projects" class="text-slate-600 hover:text-blue-600 transition duration-300">Projects</a>
+                <a href="#skills" class="text-slate-600 hover:text-blue-600 transition duration-300">Skills</a>
+                <a href="#education" class="text-slate-600 hover:text-blue-600 transition duration-300">Education</a>
+                <a href="#experience" class="text-slate-600 hover:text-blue-600 transition duration-300">Experience</a>
+                <a href="mailto:maniharsha0920@gmail.com" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300 text-sm font-semibold">Email</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-slate-800">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a href="#about" class="block text-slate-600 hover:text-blue-600">About</a>
+            <a href="#projects" class="block text-slate-600 hover:text-blue-600">Projects</a>
+            <a href="#skills" class="block text-slate-600 hover:text-blue-600">Skills</a>
+            <a href="#education" class="block text-slate-600 hover:text-blue-600">Education</a>
+            <a href="#experience" class="block text-slate-600 hover:text-blue-600">Experience</a>
+            <a href="mailto:maniharsha0920@gmail.com" class="block bg-blue-600 text-white text-center mt-2 px-4 py-2 rounded-lg hover:bg-blue-700">Email</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section id="home" class="text-center pt-12 pb-20">
+            <img src="https://placehold.co/160x160/E2E8F0/475569?text=Mani+H." alt="Mani Harsha" class="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto mb-6 object-cover shadow-lg">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 leading-tight">Mani Harsha</h1>
+            <p class="text-xl md:text-2xl text-blue-600 font-semibold mt-2">Product Manager | B2B SaaS & AI-Driven Products</p>
+            <p class="max-w-3xl mx-auto text-slate-600 mt-6 text-lg">
+                With 9+ years of experience, I specialize in delivering user-centric digital solutions by aligning engineering, data, and design teams. I have a proven track record of generating significant revenue, improving efficiency, and executing strategic roadmaps for AI/ML integrations and developer experience products.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="mailto:maniharsha0920@gmail.com" class="bg-blue-600 text-white w-full sm:w-auto px-6 py-3 rounded-lg font-semibold text-base sm:text-lg hover:bg-blue-700 transition duration-300">Email</a>
+                <a href="https://www.linkedin.com/in/mani-harsha/" target="_blank" class="bg-white border border-slate-300 text-slate-700 w-full sm:w-auto px-6 py-3 rounded-lg font-semibold text-lg hover:bg-slate-100 transition duration-300">View LinkedIn</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-slate-900">About Me</h2>
+                <p class="text-lg text-slate-500 mt-2">A little more about my journey and expertise.</p>
+            </div>
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+                <p class="text-lg text-slate-600 leading-relaxed">
+                    I am a results-oriented Product Manager passionate about building innovative B2B SaaS products that solve complex problems. My expertise lies at the intersection of technology and business, with a deep understanding of AI/ML integrations, data-driven decision making, and enhancing developer experiences.
+                    <br><br>
+                    Throughout my career, I've successfully led cross-functional teams to launch high-impact features, secure strategic partnerships, and drive significant revenue growth. I thrive in dynamic environments, using my technical background and business acumen from my MBA to translate user needs into robust, scalable, and valuable products. I am committed to operational excellence and process automation to not only build great products but also to build them efficiently.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Projects / Case Studies Section -->
+        <section id="projects" class="py-20 bg-slate-100 -mx-6 px-6">
+            <div class="container mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-slate-900">Featured Projects</h2>
+                    <p class="text-lg text-slate-500 mt-2">Highlighting key initiatives and their impact.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-900">AI-Powered Assessment Automation</h3>
+                        <p class="text-sm text-slate-500 font-medium mt-1">Inspera</p>
+                        <div class="mt-4 text-slate-600 flex-grow">
+                            <p><span class="font-semibold">Problem:</span> Large-scale assessments required significant manual effort, leading to high costs and potential for human error.</p>
+                            <p class="mt-2"><span class="font-semibold">Action:</span> Implemented an automation framework and enhanced an AI psychometrics engine to streamline the process.</p>
+                            <p class="mt-2"><span class="font-semibold">Result:</span> Generated <span class="font-bold text-blue-600">£1.2M in new revenue</span>, cut manual grading by 15%, and increased data accuracy by 25%.</p>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-900">No-Code Developer Installation</h3>
+                        <p class="text-sm text-slate-500 font-medium mt-1">BlueOptima</p>
+                        <div class="mt-4 text-slate-600 flex-grow">
+                            <p><span class="font-semibold">Problem:</span> The developer setup process was complex and time-consuming, creating a bottleneck for new engineers.</p>
+                            <p class="mt-2"><span class="font-semibold">Action:</span> Owned the strategy and launch of a no-code installation wizard that simplified and automated the entire setup workflow.</p>
+                            <p class="mt-2"><span class="font-semibold">Result:</span> Saved <span class="font-bold text-blue-600">$500K annually</span> and slashed developer setup time by a massive <span class="font-bold text-blue-600">60%</span>.</p>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-900">Strategic Microsoft Partnership</h3>
+                        <p class="text-sm text-slate-500 font-medium mt-1">Inspera</p>
+                        <div class="mt-4 text-slate-600 flex-grow">
+                            <p><span class="font-semibold">Problem:</span> Needed to expand market reach and create a new revenue stream by integrating with a major tech ecosystem.</p>
+                            <p class="mt-2"><span class="font-semibold">Action:</span> Owned the entire GTM strategy and launch for a new feature integrated with Microsoft's platform.</p>
+                            <p class="mt-2"><span class="font-semibold">Result:</span> Successfully launched the feature, securing a new <span class="font-bold text-blue-600">$800K revenue stream</span>.</p>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-900">Critical NAO Integration</h3>
+                        <p class="text-sm text-slate-500 font-medium mt-1">Tyfone</p>
+                        <div class="mt-4 text-slate-600 flex-grow">
+                            <p><span class="font-semibold">Problem:</span> High operational costs and system inefficiencies were impacting performance and the bottom line.</p>
+                            <p class="mt-2"><span class="font-semibold">Action:</span> Led the integration of a critical North American Operations (NAO) system to streamline processes.</p>
+                            <p class="mt-2"><span class="font-semibold">Result:</span> Reduced annual operational costs by a significant <span class="font-bold text-blue-600">$700K</span> and boosted system efficiency by 10%.</p>
+                        </div>
+                    </div>
+                    <!-- Project 5 -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-900">VISA VTC Card Module Transition</h3>
+                        <p class="text-sm text-slate-500 font-medium mt-1">Tyfone</p>
+                        <div class="mt-4 text-slate-600 flex-grow">
+                            <p><span class="font-semibold">Problem:</span> The existing card module was costly to maintain and was susceptible to fraudulent activities.</p>
+                            <p class="mt-2"><span class="font-semibold">Action:</span> Spearheaded the transition of card module features to the modern VISA VTC platform.</p>
+                            <p class="mt-2"><span class="font-semibold">Result:</span> Achieved <span class="font-bold text-blue-600">$680K in annual savings</span> and successfully reduced card fraud incidents by <span class="font-bold text-blue-600">16%</span>.</p>
+                        </div>
+                    </div>
+                    <!-- Project 6 -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <h3 class="text-xl font-bold text-slate-900">NTA Integration & Adoption Drive</h3>
+                        <p class="text-sm text-slate-500 font-medium mt-1">Progress</p>
+                        <div class="mt-4 text-slate-600 flex-grow">
+                            <p><span class="font-semibold">Problem:</span> A key network product was suffering from low user adoption and stagnant revenue growth.</p>
+                            <p class="mt-2"><span class="font-semibold">Action:</span> Led the integration of Network Traffic Analyzer (NTA) capabilities and a data-driven GTM strategy.</p>
+                            <p class="mt-2"><span class="font-semibold">Result:</span> Drove a <span class="font-bold text-blue-600">25% increase in user adoption</span> and delivered a <span class="font-bold text-blue-600">$700K annual revenue uplift</span>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-slate-900">Core Competencies</h2>
+                <p class="text-lg text-slate-500 mt-2">The skills and tools I use to build great products.</p>
+            </div>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Product Management</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Strategy & Roadmap</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Data-Driven Decisions</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">KPI Setting</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Product Design</span>
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Influence Without Authority</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Domain Expertise</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Operational Excellence</span>
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Developer Experience</span>
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Process Automation</span>
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">PRD & Specs</span>
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Stakeholder Management</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Technical & Tools</h3>
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">SQL</span>
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">API Integrations</span>
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">AWS</span>
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">JIRA</span>
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">Pendo</span>
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">Figma</span>
+                        <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-medium">AI/LLM Integration</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="py-20 bg-slate-100 -mx-6 px-6">
+            <div class="container mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-slate-900">Education & Certifications</h2>
+                    <p class="text-lg text-slate-500 mt-2">My academic background and professional qualifications.</p>
+                </div>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+                    <!-- Education -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6 text-center">Education</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <p class="text-lg font-semibold text-slate-800">MBA in IT Management & Business Analytics</p>
+                                <p class="text-slate-600">Jain University</p>
+                                <p class="text-sm text-slate-500">June 2021 - June 2023</p>
+                            </div>
+                            <div>
+                                <p class="text-lg font-semibold text-slate-800">BTech in Computer Science</p>
+                                <p class="text-slate-600">Vignan's Institute of Information Technology-JNTU</p>
+                                <p class="text-sm text-slate-500">Sep 2012 - May 2016</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Certifications -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6 text-center">Certifications</h3>
+                        <div class="flex flex-wrap gap-3 justify-center">
+                            <span class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-medium">Advanced AI Digital Transformation for PMs</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-medium">Build Digital Products</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-medium">PMP-Technology for Product Managers</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-medium">Google Project Management Expert</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Experience Section -->
+        <section id="experience" class="py-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-slate-900">Professional Experience</h2>
+                <p class="text-lg text-slate-500 mt-2">My career journey and key accomplishments.</p>
+            </div>
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Vertical line for desktop -->
+                <div class="absolute left-1/2 -translate-x-1/2 h-full w-0.5 bg-slate-200 hidden md:block"></div>
+
+                <div class="space-y-12 md:space-y-16">
+                    <!-- Inspera -->
+                    <div class="md:relative md:flex md:items-center odd:md:flex-row-reverse">
+                        <div class="w-full md:w-1/2 md:px-8">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                                <p class="text-sm text-blue-600 font-semibold">Jan 2025 - Present</p>
+                                <h3 class="text-xl font-bold mt-1">Technical Product Manager - AI & Data Integration</h3>
+                                <p class="text-slate-500 font-medium">Inspera</p>
+                                <ul class="mt-4 space-y-2 text-slate-600 list-disc list-inside">
+                                    <li>Generated <span class="font-bold metric-highlight">£1.2M revenue</span> with a new automation framework.</li>
+                                    <li>Secured an <span class="font-bold metric-highlight">$800K revenue stream</span> via a Microsoft partnership.</li>
+                                    <li>Cut manual grading by <span class="font-bold metric-highlight">15%</span> by enhancing an AI psychometrics engine.</li>
+                                    <li>Drove a <span class="font-bold metric-highlight">30% increase in efficiency</span> with new KPIs and dashboards.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="hidden md:block md:w-1/2"></div>
+                        <div class="absolute left-1/2 -translate-x-1/2 bg-blue-600 text-white w-10 h-10 rounded-full hidden md:flex items-center justify-center font-bold">I</div>
+                    </div>
+                    
+                    <!-- Tyfone -->
+                     <div class="md:relative md:flex md:items-center odd:md:flex-row-reverse">
+                        <div class="hidden md:block md:w-1/2"></div>
+                        <div class="w-full md:w-1/2 md:px-8">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                                <p class="text-sm text-blue-600 font-semibold">Apr 2023 - Sept 2024</p>
+                                <h3 class="text-xl font-bold mt-1">Technical Product Manager - Integrations</h3>
+                                <p class="text-slate-500 font-medium">Tyfone CDI Pvt. Ltd.</p>
+                                <ul class="mt-4 space-y-2 text-slate-600 list-disc list-inside">
+                                    <li>Reduced operational costs by <span class="font-bold metric-highlight">$700K</span> with a critical NAO integration.</li>
+                                    <li>Saved <span class="font-bold metric-highlight">$680K annually</span> and cut card fraud by <span class="font-bold metric-highlight">16%</span>.</li>
+                                    <li>Decreased critical incidents by <span class="font-bold metric-highlight">14%</span> by re-architecting alert systems.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 bg-blue-600 text-white w-10 h-10 rounded-full hidden md:flex items-center justify-center font-bold">T</div>
+                    </div>
+
+                    <!-- BlueOptima -->
+                    <div class="md:relative md:flex md:items-center odd:md:flex-row-reverse">
+                        <div class="w-full md:w-1/2 md:px-8">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                                <p class="text-sm text-blue-600 font-semibold">Sept 2022 - Apr 2023</p>
+                                <h3 class="text-xl font-bold mt-1">Technical Product Manager - Developer Excellence & Analytics</h3>
+                                <p class="text-slate-500 font-medium">BlueOptima SaaS Pvt. Ltd</p>
+                                <ul class="mt-4 space-y-2 text-slate-600 list-disc list-inside">
+                                    <li>Saved <span class="font-bold metric-highlight">$500K annually</span> and cut setup time by <span class="font-bold metric-highlight">60%</span>.</li>
+                                    <li>Improved stability by <span class="font-bold metric-highlight">25%</span> by streamlining workflows.</li>
+                                    <li>Cut Lead Time to Change by <span class="font-bold metric-highlight">30%</span> using ML automation.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="hidden md:block md:w-1/2"></div>
+                        <div class="absolute left-1/2 -translate-x-1/2 bg-blue-600 text-white w-10 h-10 rounded-full hidden md:flex items-center justify-center font-bold">B</div>
+                    </div>
+
+                    <!-- Progress -->
+                     <div class="md:relative md:flex md:items-center odd:md:flex-row-reverse">
+                        <div class="hidden md:block md:w-1/2"></div>
+                        <div class="w-full md:w-1/2 md:px-8">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                                <p class="text-sm text-blue-600 font-semibold">May 2020 - Jun 2022</p>
+                                <h3 class="text-xl font-bold mt-1">Product Manager - Networks</h3>
+                                <p class="text-slate-500 font-medium">Progress</p>
+                                <ul class="mt-4 space-y-2 text-slate-600 list-disc list-inside">
+                                    <li>Drove <span class="font-bold metric-highlight">25% user adoption</span> increase and <span class="font-bold metric-highlight">$700K revenue uplift</span>.</li>
+                                    <li>Boosted engagement by <span class="font-bold metric-highlight">12%</span> by integrating Pendo for data-driven decisions.</li>
+                                    <li>Increased delivery speed by <span class="font-bold metric-highlight">20%</span> by shifting to customer-driven priorities.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 bg-blue-600 text-white w-10 h-10 rounded-full hidden md:flex items-center justify-center font-bold">P</div>
+                    </div>
+
+                    <!-- Amazon -->
+                    <div class="md:relative md:flex md:items-center odd:md:flex-row-reverse">
+                        <div class="w-full md:w-1/2 md:px-8">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                                <p class="text-sm text-blue-600 font-semibold">Feb 2017 - May 2020</p>
+                                <h3 class="text-xl font-bold mt-1">AWS Cloud Network Engineer (Solution Architect)</h3>
+                                <p class="text-slate-500 font-medium">Amazon</p>
+                                <ul class="mt-4 space-y-2 text-slate-600 list-disc list-inside">
+                                    <li>Saved <span class="font-bold metric-highlight">$200K annually</span> by optimizing cloud spend.</li>
+                                    <li>Reduced infra costs by <span class="font-bold metric-highlight">25%</span> by migrating on-prem workloads to AWS.</li>
+                                    <li>Accelerated release cycles by <span class="font-bold metric-highlight">35%</span> by implementing CI/CD and IaC.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="hidden md:block md:w-1/2"></div>
+                        <div class="absolute left-1/2 -translate-x-1/2 bg-blue-600 text-white w-10 h-10 rounded-full hidden md:flex items-center justify-center font-bold">A</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold">Ready to build the future?</p>
+            <p class="mt-2 text-slate-300">Let's connect and discuss how I can bring value to your team.</p>
+            <div class="mt-6 flex justify-center items-center gap-4">
+                 <a href="mailto:maniharsha0920@gmail.com" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">Email</a>
+                 <a href="https://www.linkedin.com/in/mani-harsha/" target="_blank" class="text-slate-300 hover:text-white transition duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                 </a>
+            </div>
+            <p class="mt-8 text-sm text-slate-400">&copy; 2025 Mani Harsha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                // For the home link, just scroll to the top
+                if (this.getAttribute('href') === '#') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+
+                // Close mobile menu on link click
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
+
